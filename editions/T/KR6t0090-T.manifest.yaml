@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0090/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0090/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0090_001-T.yaml, hash: 'sha256:f75288d5d2dcf7b564e85a4b2a0c3ebdc57a0864c25430b7fcbc81c1ebf1ec79'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0090_001-T.markers.yaml, hash: 'sha256:de60876f28dc346a1ec5efa7c16da0528714347314c88058107832b975dd0de4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13933
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0090_T_001-0200a04.h.1
+    span:
+    - body
+    - 0
+    - 13933
+  label: 蘇悉地對受記
+  type: section
+  level: 2
+metadata:
+  title: 蘇悉地對受記
+  identifiers:
+    krp: KR6t0090
+    canon: T
+    vol: '75'
+    'no': '2392'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0090.xml
+  edition:
+    short: T
+hash: sha256:9bcca7e7df5fdabb3a1fe6d8edacbefa758c7d0cbe27f5f197534081d7b7cc02

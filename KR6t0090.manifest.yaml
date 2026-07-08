@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0090/v1
+canonical_location: https://kanripo.org/bkk/KR6t0090/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0090_001.yaml, hash: 'sha256:d7baae8cf6c265b8b444755626c2e3ee9e36475b80ad5b30b6ec2ce2c0c4facb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0090_001.markers.yaml, hash: 'sha256:a3bec08079ad593e0b9c2b2a025bde1af38cb2561d62da8a56e5e65b4029373e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13933
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0090_T_001-0200a04.h.1
+    span:
+    - body
+    - 0
+    - 13933
+  label: 蘇悉地對受記
+  type: section
+  level: 2
+metadata:
+  title: 蘇悉地對受記
+  identifiers:
+    krp: KR6t0090
+    canon: T
+    vol: '75'
+    'no': '2392'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0090.xml
+  edition:
+    short: bkk
+hash: sha256:2c08ce9f6538d84ab03964c536a8aae4e123a60f9375d2dc1a8f6b17519dba20
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
